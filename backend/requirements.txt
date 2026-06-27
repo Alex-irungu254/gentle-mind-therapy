@@ -1,0 +1,17 @@
+django>=4.2,<5.0
+djangorestframework>=3.14
+django-cors-headers>=4.0
+Pillow>=10.0
+django-environ>=0.11
+bleach>=6.0
+requests>=2.31
+pytz>=2024.1
+gunicorn>=21.0
+whitenoise>=6.5
+# Optional — uncomment when credentials are ready:
+ google-auth>=2.0
+google-auth-oauthlib>=1.0
+google-api-python-client>=2.0
+django-q2>=1.0
+# psycopg2-binary>=2.9
+# dj-database-url>=2.0
