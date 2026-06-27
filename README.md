@@ -9,20 +9,6 @@ A professional therapy website with booking, live streaming, community chat, and
 - **Real-time:** Django Channels (WebSocket) for chat
 
 ---
-
-## Project Structure
-```
-gentle-mind-therapy/
-├── backend/              # Django API
-│   ├── config/           # Django settings, urls
-│   ├── therapy/          # Main app: models, views, serializers
-│   └── manage.py
-└── frontend/             # React SPA
-    ├── src/
-    │   ├── components/   # All UI components
-    │   ├── api.js        # Axios API helpers
-    │   └── App.js        # Router / page switcher
-    └── package.json
 ```
 
 ---
@@ -45,7 +31,7 @@ python manage.py runserver
 cd frontend
 npm install
 npm start
-# Website available at http://localhost:3000/
+# Website available at http://...
 ```
 
 ---
@@ -113,18 +99,7 @@ Access at `/admin/` with superuser credentials.
 
 ## Production Deployment
 
-### Environment Variables
-```env
-DEBUG=False
-SECRET_KEY=your-strong-secret-key
-DATABASE_URL=postgres://user:pass@host/db
-EMAIL_HOST=smtp.gmail.com
-EMAIL_PORT=587
-EMAIL_HOST_USER=your@email.com
-EMAIL_HOST_PASSWORD=app-password
-DEFAULT_FROM_EMAIL=noreply@gentlemindtherapy.com
-ALLOWED_HOSTS=gentlemindtherapy.com,www.gentlemindtherapy.com
-```
+
 
 ### Email Setup (Gmail)
 1. Enable 2FA on Gmail account
@@ -135,7 +110,7 @@ ALLOWED_HOSTS=gentlemindtherapy.com,www.gentlemindtherapy.com
 ### Frontend Build
 ```bash
 cd frontend
-REACT_APP_API_URL=https://api.gentlemindtherapy.com npm run build
+
 # Deploy build/ folder to Netlify / Vercel / Nginx
 ```
 
